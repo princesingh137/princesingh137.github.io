@@ -15,6 +15,9 @@ ul,ol{margin:0 0 12px;padding-left:22px}
 li{margin-bottom:6px}
 a{color:#0645ad}
 .role{font-weight:bold;margin:2px 0}
+figure{margin:0 0 18px}
+img{max-width:100%;height:auto;border:1px solid #ccc}
+figcaption{color:#666;font-size:14px}
 .small{color:#666;font-size:15px}
 </style>
 </head>
@@ -47,6 +50,9 @@ a{color:#0645ad}
 
 <h3>Four-branch company network (Cisco Packet Tracer)</h3>
 <p>I designed a network for Wolverhampton, Birmingham, London and Manchester sites, with separate VLANs for staff and guest Wi-Fi, DHCP for each VLAN, OSPF between branches, SSH-only remote admin and access lists to keep guests out of the company network. <a href="https://github.com/princesingh137/TimHortons-Enterprise-Network-Simulation">See it on GitHub</a></p>
+<figure><a href="network-ospf.png"><img src="network-ospf.png" alt="Router output listing three OSPF neighbours in the FULL state"></a><figcaption>Head office router showing all three branches as OSPF neighbours.</figcaption></figure>
+<figure><a href="network-dhcp.png"><img src="network-dhcp.png" alt="Router commands creating DHCP pools for VLAN 10 and VLAN 20"></a><figcaption>DHCP pools for the staff and guest VLANs.</figcaption></figure>
+<figure><a href="network-guest-acl.png"><img src="network-guest-acl.png" alt="Router commands creating the GUEST_BLOCK access list"></a><figcaption>Access list stopping guest devices reaching the staff network.</figcaption></figure>
 
 <h3>Windows Server 2022 domain (home lab)</h3>
 <p>Built from scratch on Hyper-V: Active Directory, DNS, DHCP and Group Policy, extra domain controllers, Windows Deployment Services for installing machines, and Windows Server Backup for recovery.</p>
